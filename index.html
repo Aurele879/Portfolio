@@ -3,126 +3,120 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio de Aurèle Jambert, étudiant développeur généraliste">
+    <title>Aurele's Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <title>Portfolio</title>
 </head>
-
 <body>
-    <nav class="navbar">
-            <h1>Aurèle Jambert</h1>
-            <a href="assets/CV.pdf" target="_blank" rel="noopener noreferrer"><img class="logo" src="assets/logo.png" alt="profile image"></a>
-            <ul class="links">
-                <li><a href="index.html"><img src="assets/home.png" alt="logo house"></a></li>
-                <li><a href="#skills"><img src="assets/skills.png" alt="logo skills"></a></li>
-                <li><a href="#projects"><img src="assets/projects.png" alt="logo pen"></a></li>
-                <li><a href="#contact"><img src="assets/contact.png" alt="logo mail"></a></li>
-            </ul>
-    </nav>
-
-    <section class="box">
-        <h2 id="intro">Une rapide présentation</h2>
+    <div class="container">
+        <img src="assets/pp.png" alt="Photo de profil">
+        <h1>Aurèle Jambert</h1>
         <p>
-            Bienvenue sur mon portfolio, vous trouverez ici toutes les informations concernant mes compétences, mes projets et mes centres d'intérêt.
-            Cette page a pour but, au passage, de vous démontrer mes compétences en HTML et en CSS.
-            Ce site est sujet à évolution et va continuellement se remplir de nouveau contenu au fur et à mesure de mes expériences, formations, projets, etc.
-            N'hésitez pas à me contacter via les moyens listés en bas de page, je me ferai un plaisir de vous répondre.
-            <br><strong>Note : Si vous souhaitez consulter mon CV, vous pouvez simplement cliquer sur la photo de profil au centre de la barre de navigation.</strong>
+            Développeur généraliste, étudiant en Bachelor Universitaire de Technologie en Informatique à Aix En Provence. <br>
+            Je suis actuellement stagiaire à l'Autorité de Surerté Nuclaire à Cadarache, 
+            concentré sur le developpement d'une IHM dans le contexte du logiciel ASTEC.
         </p>
+        <a href="https://github.com/Aurele879" class="social_btn"><img src="assets/github.png" alt="Github"></a>
+    </div>
 
-    </section>
+    <div class="projects">
+        <div class="container">
+            <div class="project">
+                <img src="assets/kanoite.png" alt="Logo Kanoite Launcher">
+                <h3><a href="#">Kanoite Launcher</a></h3>
+                <p>Kanoite Launcher est un projet solo de launcher Minecraft multi-versions, capable de segmenter les profils du joueur, d'installer des mods et de proposer une version personnalisée du jeu à l'aide d'un modpack intégré (<code>.mrpack</code>).</p>
+            </div>
+        </div>
 
-<section class="box">
-    <h2 id="skills">Compétences</h2>
-    
-    <div class="carousel-container">
-        <div class="carousel-track">
-            <div class="carousel-group">
-                <img src="assets/python.png" alt="Python" title="Python">
-                <img src="assets/cpp.png" alt="C++" title="C++">
-                <img src="assets/java.png" alt="Java" title="Java">
-                <img src="assets/bash.png" alt="Bash" title="Bash">
-                <img src="assets/sql.png" alt="SQL" title="SQL">
-                <img src="assets/html.png" alt="HTML" title="HTML">
-                <img src="assets/css.png" alt="CSS" title="CSS">
-                <img src="assets/pr.png" alt="Adobe Premiere" title="Adobe Premiere">
-                <img src="assets/anglais.png" alt="Anglais" title="Anglais">
+        <div class="container">
+            <div class="project">
+                <img src="assets/cyberdeck.png" alt="Logo Cyberdeck">
+                <h3><a href="#">Cyberdeck</a></h3>
+                <p>Cyberdeck est aussi un projet solo, cette fois il s'agit d'un gestionnaire de mods en CLI pour Cyberpunk 2077, capable d'extraire des archives (<code>.zip</code>), de placer leurs fichiers dans le dossier du jeu et de les désinstaller proprement sans affecter les fichiers natifs du jeu en question.</p>
             </div>
-            <div class="carousel-group" aria-hidden="true">
-                <img src="assets/python.png" alt="Python" title="Python">
-                <img src="assets/cpp.png" alt="C++" title="C++">
-                <img src="assets/java.png" alt="Java" title="Java">
-                <img src="assets/bash.png" alt="Bash" title="Bash">
-                <img src="assets/sql.png" alt="SQL" title="SQL">
-                <img src="assets/html.png" alt="HTML" title="HTML">
-                <img src="assets/css.png" alt="CSS" title="CSS">
-                <img src="assets/pr.png" alt="Adobe Premiere" title="Adobe Premiere">
-                <img src="assets/anglais.png" alt="Anglais" title="Anglais">
+        </div>
+
+        <div class="container">
+            <div class="project">
+                <img src="assets/number_rush.png" alt="Logo NumberRush Revamp">
+                <h3><a href="#">NumberRush Revamp</a></h3>
+                <p>NumberRush Revamp est un jeu de type match-3 en CLI écrit en C++ basé sur un projet de SAE de première année, je l'ai retravaillé afin de proposer une synthèse plus propre que le projet originale, corrigant certanes failles.</p>
             </div>
-            <div class="carousel-group" aria-hidden="true">
-                <img src="assets/python.png" alt="Python" title="Python">
-                <img src="assets/cpp.png" alt="C++" title="C++">
-                <img src="assets/java.png" alt="Java" title="Java">
-                <img src="assets/bash.png" alt="Bash" title="Bash">
-                <img src="assets/sql.png" alt="SQL" title="SQL">
-                <img src="assets/html.png" alt="HTML" title="HTML">
-                <img src="assets/css.png" alt="CSS" title="CSS">
-                <img src="assets/pr.png" alt="Adobe Premiere" title="Adobe Premiere">
-                <img src="assets/anglais.png" alt="Anglais" title="Anglais">
+        </div>
+
+        <div class="container">
+            <div class="project">
+                <img src="assets/matheopolis.png" alt="Logo Mathéopolis">
+                <h3><a href="#">Mathéopolis</a></h3>
+                <p>Développé en équipe dans le cadre d'une SAÉ de 2<sup>e</sup> année de BUT Informatique, Mathéopolis est une plateforme web pédagogique et ludique inspirée de la collection d'ouvrages éponyme, destinée aux collégiens et lycéens pour apprendre, réviser ou redécouvrir les mathématiques à travers une aventure interactive.</p>
             </div>
-            <div class="carousel-group" aria-hidden="true">
-                <img src="assets/python.png" alt="Python" title="Python">
-                <img src="assets/cpp.png" alt="C++" title="C++">
-                <img src="assets/java.png" alt="Java" title="Java">
-                <img src="assets/bash.png" alt="Bash" title="Bash">
-                <img src="assets/sql.png" alt="SQL" title="SQL">
-                <img src="assets/html.png" alt="HTML" title="HTML">
-                <img src="assets/css.png" alt="CSS" title="CSS">
-                <img src="assets/pr.png" alt="Adobe Premiere" title="Adobe Premiere">
-                <img src="assets/anglais.png" alt="Anglais" title="Anglais">
+        </div>
+
+        <div class="container">
+            <div class="project">
+                <img src="assets/tochiro.png" alt="Logo Tochiro">
+                <h3><a href="#">Tochiro</a></h3>
+                <p>Tochiro, en hommage à l'ami d'Albator dans le manga de Leiji Matsumoto, est un petit logiciel développé en solo qui a pour objectif d'encapsuler la webapp de Gemini dans une application de bureau.</p>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="project">
+                <img src="assets/lynx.png" alt="Logo Lynx">
+                <h3><a href="#">Lynx</a></h3>
+                <p>Lynx est un de mes premiers projets en python, il s'agit d'un simple menu en GUI utilisant PyWebView pour relier des boutons à des accès rapides dans des dossiers de l'ordinateur.</p>
             </div>
         </div>
     </div>
-</section>
 
-    <section class="box">
-        <h2 id="projects">Projets</h2>
-        <p>Tous les projets présentés dans cette section sont trouvables sous forme de dépôts GitHub.</p>
-        <div class="mini-box">
-            <img src="assets/kanoite.png" alt="logo kanoite launcher">
-            <h4><a href="https://aurele879.github.io/Kanoite-Launcher/" class="project-link">Kanoite Launcher</a> : Un launcher Minecraft avec un GUI complet qui permet la séparation des fichiers du jeu par des profils écrit en Python </h4>
-        </div>
-        <div class="mini-box">
-            <img src="assets/number_rush.png" alt="logo c++ project" >
-            <h4><a href="https://github.com/Aurele879/Number-Rush-Revamp" class="project-link">Number Rush Revamp</a> : Un jeu de type match-3 en CLI écrit en C++ basé sur un projet universitaire et retravaillé personnellement par la suite</h4>
-        </div>
-        <div class="mini-box">
-            <img src="assets/cyberdeck.png" alt="logo cyberdeck" >
-            <h4><a href="https://aurele879.github.io/Cyberdeck/" class="project-link">Cyberdeck</a> : Un gestionnaire de mods en CLI pour Cyberpunk 2077 écrit en Python</h4>
+    <div class="sidebar">
+        <div class="skill">
+            <img src="assets/anglais.png" alt="Anglais">
+            <h3>Anglais</h3>
+            <p>Cambridge B2 First Certificate</p>
         </div>
 
-    </section>
-
-    <section class="box">
-        <h2 id="contact">Contacts</h2>
-        <div class="box-contacts">
-            <div class="mini-box">
-                <img src="assets/linkedin.png" alt="logo linkedin">
-                <h4><a href="https://www.linkedin.com/in/aur%C3%A8le-jambert-b5a967278/" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn</a> : Pour toute communication professionnelle</h4>
-            </div>
-            <div class="mini-box">
-                <img src="assets/github.png" alt="logo github">
-                <h4><a href="https://github.com/Aurele879" target="_blank" rel="noopener noreferrer" class="social-link">GitHub</a> : Si vous souhaitez découvrir en détail mes projets</h4>
-            </div>
+        <div class="skill">
+            <img src="assets/python.png" alt="Python">
+            <h3>Python</h3>
         </div>
-    </section>
 
-    <footer class="box">
-        <p>© 2027 Aurèle Jambert. Tous droits réservés.</p>
-    </footer>
+        <div class="skill">
+            <img src="assets/cpp.png" alt="C++">
+            <h3>C++</h3>
+        </div>
 
+        <div class="skill">
+            <img src="assets/java.png" alt="Java">
+            <h3>Java</h3>
+        </div>
+
+        <div class="skill">
+            <img src="assets/sql.png" alt="SQL">
+            <h3>SQL</h3>
+        </div>
+
+        <div class="skill">
+            <img src="assets/html.png" alt="HTML">
+            <h3>HTML</h3>
+        </div>
+
+        <div class="skill">
+            <img src="assets/css.png" alt="CSS">
+            <h3>CSS</h3>
+        </div>
+
+        <div class="skill">
+            <img src="assets/php.png" alt="PHP">
+            <h3>PHP</h3>
+        </div>
+
+        <div class="skill">
+            <img src="assets/git.png" alt="Git">
+            <h3>Git</h3>
+        </div>
+    </div>
 </body>
 </html>
