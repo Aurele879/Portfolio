@@ -10,7 +10,16 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
+    <nav class="navbar">
+        <a href="#" class="nav-brand">Accueil</a>
+        <div class="nav-links">
+            <a href="#">Projets</a>
+            <a href="contact.html">Contact</a>
+            <a href="https://github.com/Aurele879" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+    </nav>
+
+    <div class="container hero">
         <img src="assets/pp.png" alt="Photo de profil">
         <h1>Aurèle Jambert</h1>
         <p>
@@ -18,10 +27,9 @@
             Je suis actuellement stagiaire à l'Autorité de Surerté Nuclaire à Cadarache, 
             concentré sur le developpement d'une IHM dans le contexte du logiciel ASTEC.
         </p>
-        <a href="https://github.com/Aurele879" class="social_btn"><img src="assets/github.png" alt="Github"></a>
     </div>
 
-    <div class="projects">
+    <div class="projects" id="projects">
         <div class="container">
             <div class="project">
                 <img src="assets/kanoite.png" alt="Logo Kanoite Launcher">
@@ -71,7 +79,7 @@
         </div>
     </div>
 
-    <div class="sidebar">
+    <div class="sidebar" id="skills">
         <div class="skill">
             <img src="assets/anglais.png" alt="Anglais">
             <h3>Anglais</h3>

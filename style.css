@@ -39,6 +39,46 @@ p {
     margin: 0;
 }
 
+.navbar {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 16px;
+}
+
+.nav-brand {
+    color: var(--text-heading);
+    text-decoration: none;
+    font-size: 1.15rem;
+    font-weight: 700;
+    transition: opacity 0.2s ease;
+}
+
+.nav-brand:hover {
+    opacity: 0.85;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: var(--text-primary);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    opacity: 0.85;
+    transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+.nav-links a:hover {
+    opacity: 1;
+    color: var(--text-heading);
+}
+
 .container,
 .sidebar {
     background-color: var(--bg-surface);
@@ -47,13 +87,18 @@ p {
     padding: 24px;
 }
 
-body > .container {
+body > .container.hero {
     grid-column: 1 / -1;
     display: grid;
     grid-template-columns: auto 1fr auto;
     column-gap: 16px;
     row-gap: 8px;
     align-items: start;
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 0;
+    padding: 8px 0 28px 0;
 }
 
 body > .container > img {
@@ -163,7 +208,7 @@ body > .container > p {
 
 .sidebar {
     grid-column: 2;
-    grid-row: 2;
+    grid-row: 3;
     display: flex;
     flex-direction: column;
     gap: 16px;
@@ -200,4 +245,54 @@ body > .container > p {
 .skill p {
     grid-column: 2;
     font-size: 0.85rem;
+}
+
+.contact-cards {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.contact-card {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 16px;
+    row-gap: 4px;
+    align-items: center;
+}
+
+.contact-card img {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    width: 48px;
+    height: auto;
+    border-radius: 6px;
+}
+
+.contact-card h3,
+.contact-card p {
+    grid-column: 2;
+}
+
+.contact-card a {
+    color: var(--text-primary);
+    text-decoration: none;
+}
+
+.contact-card a:hover {
+    text-decoration: underline;
+}
+
+.gif-container {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gif-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
 }
